@@ -1,73 +1,80 @@
 
-# Hi, I'm Raúl Arturo Ruiz 👋
-### Data Analyst | Healthcare & Business Analytics
+# ¡Hola! Soy Raúl Arturo Ruiz 👋
 
-I'm a Data Analyst with a background in Nursing and healthcare operations. I combine my clinical experience with data analytics to transform information into actionable insights that support decision-making, operational efficiency, and service quality.
+### Analista de Datos | Data Analyst
 
-Soy Analista de Datos con formación en Enfermería y experiencia en operaciones del sector salud. Combino mi conocimiento clínico con herramientas de análisis de datos para transformar información en insights que contribuyan a la toma de decisiones, la eficiencia operativa y la calidad de los servicios.
+Me apasiona transformar datos en información estratégica que permita comprender problemas, descubrir oportunidades y tomar mejores decisiones.
+
+Mi enfoque combina pensamiento analítico, resolución de problemas y visión de negocio para convertir información en insights accionables. Me interesa ir más allá de los números: comprender qué sucede, identificar por qué sucede y aportar elementos que impulsen mejoras y resultados.
+
+Trabajo con herramientas como Python, SQL, Excel, Power BI y Tableau para explorar, limpiar, analizar y visualizar datos, desarrollando soluciones que faciliten la interpretación de información y la toma de decisiones.
+
+Mi objetivo es seguir creciendo en el ámbito de la analítica de datos y contribuir a proyectos donde la información se convierta en una ventaja para las organizaciones.
 
 ---
 
-## 🧠 About Me | Sobre mí
+## 🧠 Sobre mí | About Me
 
-- 📊 Focused on data analysis, business intelligence, and data-driven decision-making.
-- 🏥 Healthcare background with experience in intensive care and team management.
-- 🌎 International academic experience at Universitat de Lleida, Spain.
-- 📈 Interested in Healthcare Analytics, Business Analytics, and process improvement.
-- 🚀 Always learning and developing new technical skills.
+- 📊 Análisis de datos orientado a la toma de decisiones.
+- 🔎 Pensamiento crítico, análisis exploratorio e identificación de patrones.
+- 📈 Interpretación de métricas, KPIs y desempeño de negocio.
+- ⚙️ Limpieza, transformación y visualización de datos.
+- 🌎 Perspectiva internacional y adaptabilidad a distintos entornos profesionales.
+- 🚀 En constante evolución, aprendizaje y desarrollo profesional.
 
-## 🛠️ Technical Skills | Habilidades técnicas
+## 🛠️ Habilidades técnicas | Technical Skills
 
-**Data Analysis**
+**Análisis y procesamiento de datos | Data Analysis & Processing**
 - Python (Pandas)
 - SQL
 - Excel & Google Sheets
 - Exploratory Data Analysis (EDA)
 - Data Cleaning & Transformation
 
-**Data Visualization & BI**
+**Visualización e inteligencia de negocios | Data Visualization & Business Intelligence**
 - Power BI
 - Tableau
 - KPIs & Business Metrics
 - Data Visualization
 
-## 📂 Featured Projects | Proyectos destacados
+## 📂 Proyectos destacados | Featured Projects
 
-*Selected projects showcasing my analytical skills and problem-solving approach.*
+### 1. Análisis de retención y abandono de clientes | Customer Retention & Churn Analysis
 
-### 1. Customer Retention & Churn Analysis
-**Tools:** SQL | Data Analysis
+**Herramientas | Tools:** SQL
 
-Analysis of customer behavior, segmentation, churn, and cohort retention to identify patterns and support customer retention strategies.
+Análisis del comportamiento de usuarios para identificar patrones de actividad, segmentar clientes y estudiar indicadores de churn y retención mediante cohortes. Enfoque en generar información útil para comprender el comportamiento de los clientes y apoyar estrategias de retención.
 
-### 2. E-commerce Business Analytics
-**Tools:** Python | Pandas | Power BI | SQL
+### 2. Análisis de negocio en comercio electrónico | E-commerce Business Analysis
 
-Data cleaning, business metrics, performance analysis, and dashboard development to support e-commerce decision-making.
+**Herramientas | Tools:** Python, Pandas, SQL, Power BI
 
-### 3. Environmental Data Analysis
-**Tools:** Python | Pandas
+Limpieza y transformación de datos comerciales para analizar ventas, desempeño de productos e indicadores de negocio. Desarrollo de métricas y visualizaciones orientadas a identificar tendencias y facilitar la toma de decisiones.
 
-Data cleaning and exploratory analysis of environmental indicators, pollution levels, and urban mobility.
+### 3. Análisis de datos ambientales | Environmental Data Analysis
 
-### 4. Market & Statistical Analysis
-**Tools:** Python | Statistical Analysis | Data Visualization
+**Herramientas | Tools:** Python, Pandas
 
-Exploratory analysis, correlation assessment, and interpretation of business metrics to identify trends and relationships.
+Procesamiento y análisis exploratorio de información relacionada con emisiones de CO₂, contaminación y movilidad urbana. Aplicación de técnicas de limpieza, estandarización y transformación para preparar los datos y facilitar su análisis.
+
+### 4. Análisis estadístico y de mercado | Statistical & Market Analysis
+
+**Herramientas | Tools:** Python, Estadística, Visualización de datos
+
+Exploración de datos para evaluar relaciones entre variables, identificar patrones y analizar indicadores de comportamiento. Aplicación de métodos estadísticos e interpretación de resultados para generar insights relevantes, evitando asumir relaciones causales sin evidencia.
 
 ---
 
-## 🎓 Education | Formación
+## 🎓 Formación académica | Education
 
-- **Certified Data Analyst** — TripleTen
-- **Bachelor's Degree in Nursing** — Universidad Autónoma de Baja California (UABC)
-- **International Academic Exchange** — Universitat de Lleida, Spain
+- **Analista de Datos Certificado | Certified Data Analyst** — TripleTen
+- **Licenciatura en Enfermería | Bachelor's Degree in Nursing** — Universidad Autónoma de Baja California (UABC)
+- **Intercambio académico internacional | International Academic Exchange** — Universitat de Lleida, España
 
-## 🤝 Let's Connect | Contacto
+## 🤝 Conectemos | Let's Connect
 
-- 💼 [LinkedIn](YOUR_LINKEDIN_URL)
-- 📁 [Portfolio](YOUR_NOTION_URL)
-- 📧 Email: ra.arturoruiz@gmail.com
+- 💼 LinkedIn: [Mi perfil](YOUR_LINKEDIN_URL)
+- 📁 Portafolio: [Mis proyectos](YOUR_NOTION_URL)
 
 ---
 
