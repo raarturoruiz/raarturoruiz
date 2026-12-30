@@ -73,8 +73,8 @@ Exploración de datos para evaluar relaciones entre variables, identificar patro
 
 ## 🤝 Conectemos | Let's Connect
 
-- 💼 LinkedIn: [Mi perfil](YOUR_LINKEDIN_URL)
-- 📁 Portafolio: [Mis proyectos](YOUR_NOTION_URL)
+- 💼 LinkedIn: [Mi perfil](www.linkedin.com/in/ra-arturoruiz)
+- 📁 Portafolio: [Mis proyectos](https://github.com/raarturoruiz)
 
 ---
 
